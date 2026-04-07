@@ -1,0 +1,16 @@
+module.exports = {
+  ticketTypes: [
+    { label: 'Suporte', value: 'suporte' },
+    { label: 'Denúncia', value: 'denuncia' },
+    { label: 'Proposta', value: 'proposta' },
+    { label: 'Reportar bug', value: 'bug' },
+    { label: 'Doação', value: 'doacao' }
+  ],
+  TICKET_CHANNEL_PREFIX: '📃',
+  BUTTONS: {
+    CLOSE: 'close_ticket',
+    POKE: 'poke_ticket_owner',
+    REMOVE_USER: 'remove_user',
+    ADD_USER: 'add_user'
+  }
+};
